@@ -1,33 +1,44 @@
+
 # My Daily Tasks — Todo Application
 
 A responsive, static Todo Application created for DigiSkills 3.0 Batch-05, Full Stack Development with MERN, Hands-on Exercise No. 1.
 
-## Project structure
+## Project Structure
 
-```text
 todo-application/
-├── index.html
-├── css/
-│   └── style.css
-└── README.md
-```
+- index.html
+- css/
+  - style.css
+- README.md
 
-## Features in this static version
+## Features
 
-- Semantic HTML structure: header, main, sections, form, list and footer
-- Task title, due date and priority form fields
-- All, Active and Completed filter buttons
-- Five sample tasks with checkboxes, priority, due date, Edit and Delete buttons
-- Different Low, Medium and High priority label colors
-- Completed task titles shown with line-through
-- Responsive layout for mobile and desktop screens
+- Task title input field
+- Due date input field
+- Priority selection: Low, Medium and High
+- Add Task button
+- All, Active and Completed filters
+- Five sample tasks
+- Task checkboxes
+- Edit and Delete buttons
+- Different priority colors
+- Completed tasks displayed with line-through
+- Responsive design for mobile, tablet and desktop
 
-**Note:** As required by the exercise, this first version is static. Buttons and form actions are visual only and do not perform task operations.
+## Technologies Used
 
-## Run locally
+- HTML5
+- CSS3
+- Responsive Media Queries
 
-Open `index.html` in a web browser.
+## How to Run
 
-## GitHub
+Open index.html in a web browser.
 
-Create a public repository named `todo-application`, upload these files, and add the repository URL to your MS Word solution document.
+## Note
+
+This is a static Todo Application. Buttons and form actions are visual only.
+
+## Repository
+
+GitHub Repository: https://github.com/YOUR-USERNAME/todo-application
