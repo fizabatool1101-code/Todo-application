@@ -2,244 +2,194 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description" content="My Daily Tasks - A clean and professional daily task management dashboard.">
-
-    <title>My Daily Tasks | Task Manager</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="./style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Daily Tasks</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
 </head>
-
 <body>
 
-    <!-- Header -->
-    <header class="site-header">
-        <nav class="navbar">
-            <a href="#" class="brand">
-                <span class="brand-icon">✓</span>
-                <span>TaskFlow</span>
-            </a>
+  <main class="app">
 
-            <span class="header-label">MY DAILY TASKS</span>
-        </nav>
-
-        <div class="hero">
-            <span class="hero-tag">✦ YOUR PERSONAL PRODUCTIVITY SPACE</span>
-            <h1>Make Every Day <span>Count.</span></h1>
-            <p>Plan your tasks, stay focused and achieve your goals.</p>
+    <!-- Daily task dashboard -->
+    <section class="dashboard">
+      <header class="welcome">
+        <div class="status">
+          <span>MY DAILY PLANNER</span>
+          <span class="status-dot">●</span>
         </div>
-    </header>
 
-    <!-- Main Content -->
-    <main class="main-container">
+        <h1>Good morning,<br>Fiza!</h1>
+        <p class="date">Sunday, 28 December</p>
 
-        <!-- Welcome Section -->
-        <section class="welcome-section">
+        <div class="progress-track">
+          <div class="progress-fill"></div>
+        </div>
+        <p class="progress-text">2/6 Tasks completed <span>33%</span></p>
+      </header>
+
+      <div class="dashboard-body">
+
+        <section class="date-section">
+          <div class="section-heading">
+            <h2>Your Schedule</h2>
+            <span class="muted">This week</span>
+          </div>
+
+          <div class="date-list">
+            <div class="date-card selected"><strong>28</strong><span>Sun</span></div>
+            <div class="date-card"><strong>29</strong><span>Mon</span></div>
+            <div class="date-card"><strong>30</strong><span>Tue</span></div>
+            <div class="date-card"><strong>31</strong><span>Wed</span></div>
+          </div>
+        </section>
+
+        <section class="tasks-section">
+          <div class="section-heading">
             <div>
-                <p class="eyebrow">YOUR WORKSPACE</p>
-                <h2>Welcome Back! 👋</h2>
-                <p class="welcome-text">
-                    Let's make today productive and meaningful.
-                </p>
+              <h2>My Tasks</h2>
+              <p class="muted">Stay focused and get things done.</p>
             </div>
+            <span class="task-count">06 tasks</span>
+          </div>
 
-            <div class="date-card">
-                <span>DAILY PLANNER</span>
-                <strong>Stay Organized</strong>
-            </div>
-        </section>
+          <div class="task-list">
 
-        <!-- Statistics -->
-        <section class="stats-grid" aria-label="Task statistics">
-
-            <article class="stat-card">
-                <div class="stat-icon purple">☷</div>
-                <div>
-                    <p>Total Tasks</p>
-                    <h3>05</h3>
-                </div>
+            <article class="task-item completed">
+              <span class="task-time">06:00<br>07:00</span>
+              <div class="task-info">
+                <h3>Fitness</h3>
+                <p>Exercise and gym</p>
+              </div>
+              <label class="check-wrap">
+                <input type="checkbox" checked>
+                <span class="checkmark"></span>
+              </label>
             </article>
 
-            <article class="stat-card">
-                <div class="stat-icon orange">◷</div>
-                <div>
-                    <p>In Progress</p>
-                    <h3>04</h3>
-                </div>
+            <article class="task-item completed">
+              <span class="task-time">07:00<br>08:00</span>
+              <div class="task-info">
+                <h3>Check Messages</h3>
+                <p>Review and respond to messages</p>
+              </div>
+              <label class="check-wrap">
+                <input type="checkbox" checked>
+                <span class="checkmark"></span>
+              </label>
             </article>
 
-            <article class="stat-card">
-                <div class="stat-icon green">✓</div>
-                <div>
-                    <p>Completed</p>
-                    <h3>01</h3>
-                </div>
+            <article class="task-item">
+              <span class="task-time">08:00<br>14:00</span>
+              <div class="task-info">
+                <h3>Attend Classes</h3>
+                <p>Focus on learning and study</p>
+              </div>
+              <label class="check-wrap">
+                <input type="checkbox">
+                <span class="checkmark"></span>
+              </label>
             </article>
 
+            <article class="task-item">
+              <span class="task-time">14:00<br>16:00</span>
+              <div class="task-info">
+                <h3>Work on Projects</h3>
+                <p>Focus on daily deliverables</p>
+              </div>
+              <label class="check-wrap">
+                <input type="checkbox">
+                <span class="checkmark"></span>
+              </label>
+            </article>
+
+            <article class="task-item">
+              <span class="task-time">16:00<br>18:00</span>
+              <div class="task-info">
+                <h3>Attend Meetings</h3>
+                <p>Team meeting and discussion</p>
+              </div>
+              <label class="check-wrap">
+                <input type="checkbox">
+                <span class="checkmark"></span>
+              </label>
+            </article>
+
+            <article class="task-item">
+              <span class="task-time">18:00<br>18:30</span>
+              <div class="task-info">
+                <h3>Break Time</h3>
+                <p>Relax and refresh your mind</p>
+              </div>
+              <label class="check-wrap">
+                <input type="checkbox">
+                <span class="checkmark"></span>
+              </label>
+            </article>
+
+          </div>
+
+          <a class="add-task-link" href="#new-task">＋</a>
         </section>
+      </div>
+    </section>
 
-        <!-- Task Management -->
-        <section class="dashboard-card">
+    <!-- New task form -->
+    <section class="new-task" id="new-task">
+      <header class="form-header">
+        <span class="back-icon">←</span>
+        <h2>New Task</h2>
+        <span class="clock-icon">◷</span>
+      </header>
 
-            <div class="section-heading">
-                <div>
-                    <p class="eyebrow">PLAN YOUR DAY</p>
-                    <h2>Create a New Task</h2>
-                    <p class="section-description">
-                        Add your task details and set its priority.
-                    </p>
-                </div>
+      <form class="task-form">
 
-                <span class="heading-icon">✦</span>
-            </div>
+        <label class="field-label" for="category">Category</label>
+        <select id="category" class="field">
+          <option>💡　Idea</option>
+          <option>📚　Study</option>
+          <option>💼　Work</option>
+          <option>🏃　Personal</option>
+        </select>
 
-            <form class="task-form">
+        <label class="field-label" for="task-name">Task Name</label>
+        <input class="field" id="task-name" type="text" placeholder="Enter task name">
 
-                <div class="form-group task-title-field">
-                    <label for="task-title">Task Title</label>
-                    <input
-                        type="text"
-                        id="task-title"
-                        placeholder="What needs to be done?"
-                    >
-                </div>
+        <label class="field-label" for="description">Description</label>
+        <textarea class="field description" id="description" placeholder="Write task description"></textarea>
 
-                <div class="form-group">
-                    <label for="due-date">Due Date</label>
-                    <input
-                        type="date"
-                        id="due-date"
-                    >
-                </div>
+        <div class="field-row">
+          <div>
+            <label class="field-label" for="due-date">Due Date</label>
+            <input class="field" id="due-date" type="date">
+          </div>
+          <div>
+            <label class="field-label" for="task-time">Time</label>
+            <input class="field" id="task-time" type="time">
+          </div>
+        </div>
 
-                <div class="form-group">
-                    <label for="priority">Priority Level</label>
-                    <select id="priority">
-                        <option value="">Select Priority</option>
-                        <option value="low">Low</option>
-                        <option value="medium">Medium</option>
-                        <option value="high">High</option>
-                    </select>
-                </div>
+        <label class="field-label" for="priority">Priority</label>
+        <select class="field" id="priority">
+          <option>Choose priority</option>
+          <option>High</option>
+          <option>Medium</option>
+          <option>Low</option>
+        </select>
 
-                <button type="button" class="add-btn">
-                    <span>＋</span> Add Task
-                </button>
+        <div class="assigned">
+          <span>Assigned to</span>
+          <div class="user-avatar">F<span>+</span></div>
+        </div>
 
-            </form>
+        <button class="create-button" type="button">Create Task</button>
+        <p class="form-note">Plan your day, one task at a time.</p>
+      </form>
+    </section>
 
-            <!-- Task List Heading -->
-            <div class="tasks-heading">
-                <div>
-                    <p class="eyebrow">YOUR DAILY GOALS</p>
-                    <h2>My Tasks</h2>
-                </div>
-
-                <span class="task-count">05 Tasks</span>
-            </div>
-
-            <!-- Filters -->
-            <div class="filter-bar" aria-label="Task filters">
-                <button type="button" class="filter-btn active">All Tasks</button>
-                <button type="button" class="filter-btn">Active</button>
-                <button type="button" class="filter-btn">Completed</button>
-            </div>
-
-            <!-- Task List -->
-            <ul class="task-list">
-
-                <li class="task-item">
-                    <input type="checkbox" id="task1">
-                    <div class="task-content">
-                        <label for="task1">Complete HTML Assignment</label>
-                        <p>Finish the HTML project and review the code.</p>
-                        <span class="due-label">Due: January 02, 2027</span>
-                    </div>
-                    <span class="priority high">High</span>
-                    <div class="task-actions">
-                        <button type="button" class="edit-btn">Edit</button>
-                        <button type="button" class="delete-btn">Delete</button>
-                    </div>
-                </li>
-
-                <li class="task-item">
-                    <input type="checkbox" id="task2">
-                    <div class="task-content">
-                        <label for="task2">Learn CSS Styling</label>
-                        <p>Practice layouts, colors and responsive design.</p>
-                        <span class="due-label">Due: January 03, 2027</span>
-                    </div>
-                    <span class="priority medium">Medium</span>
-                    <div class="task-actions">
-                        <button type="button" class="edit-btn">Edit</button>
-                        <button type="button" class="delete-btn">Delete</button>
-                    </div>
-                </li>
-
-                <li class="task-item completed">
-                    <input type="checkbox" id="task3" checked>
-                    <div class="task-content">
-                        <label for="task3">Learn HTML Basics</label>
-                        <p>Understand HTML elements and page structure.</p>
-                        <span class="due-label">Completed</span>
-                    </div>
-                    <span class="priority low">Low</span>
-                    <div class="task-actions">
-                        <button type="button" class="edit-btn">Edit</button>
-                        <button type="button" class="delete-btn">Delete</button>
-                    </div>
-                </li>
-
-                <li class="task-item">
-                    <input type="checkbox" id="task4">
-                    <div class="task-content">
-                        <label for="task4">Practice JavaScript</label>
-                        <p>Study variables, functions and basic logic.</p>
-                        <span class="due-label">Due: January 05, 2027</span>
-                    </div>
-                    <span class="priority high">High</span>
-                    <div class="task-actions">
-                        <button type="button" class="edit-btn">Edit</button>
-                        <button type="button" class="delete-btn">Delete</button>
-                    </div>
-                </li>
-
-                <li class="task-item">
-                    <input type="checkbox" id="task5">
-                    <div class="task-content">
-                        <label for="task5">Create GitHub Repository</label>
-                        <p>Organize and publish the project files.</p>
-                        <span class="due-label">Due: January 06, 2027</span>
-                    </div>
-                    <span class="priority medium">Medium</span>
-                    <div class="task-actions">
-                        <button type="button" class="edit-btn">Edit</button>
-                        <button type="button" class="delete-btn">Delete</button>
-                    </div>
-                </li>
-
-            </ul>
-
-            <div class="bottom-note">
-                <span>✦</span>
-                Small steps every day lead to big achievements.
-            </div>
-
-        </section>
-
-    </main>
-
-    <!-- Footer -->
-    <footer class="site-footer">
-        <p>© 2027 My Daily Tasks. Designed for productivity.</p>
-        <span>Made with care ♡</span>
-    </footer>
+  </main>
 
 </body>
 </html>
